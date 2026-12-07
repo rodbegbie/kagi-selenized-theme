@@ -955,3 +955,12 @@ circle.clock {
 .filter-item.dropdown:has(> ._0_selected) .caret {
   color: inherit;
 }
+
+.related-items a {
+  background-color: var(--related-item-bg);
+  color: var(--fg-1);
+}
+
+.related-items a:hover {
+  background-color: var(--related-item-hover-bg);
+}
